@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">ALKS.</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button id="themeBtn" class="btn btn-outline" style="padding: 5px 15px;">🌙 Dark</button></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1 class="title">Capaian <span>Saya</span></h1>
+        <p class="subtitle">Riwayat pembelajaran yang saya selesaikan.</p>
+
+        <div style="display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;">
+            <button class="btn filter-btn active-filter" onclick="filterProjects('all', event)">Semua</button>
+            <button class="btn btn-outline filter-btn" onclick="filterProjects('web', event)">Web</button>
+            <button class="btn btn-outline filter-btn" onclick="filterProjects('ui', event)">Content Creative</button>
+            <button class="btn btn-outline filter-btn" onclick="filterProjects('ui', event)">Networking</button>
+        </div>
+
+        <div class="grid-container">
+            <article class="card project-card" data-category="web" style="transition: opacity 0.3s ease;">
+                <h3 style="margin-bottom: 10px;">Portofolio Pribadi</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Membuat tampilan perkenalan yang menarik</p>
+                <span style="font-size: 0.8rem; background: var(--border-color); padding: 3px 8px; border-radius: 4px;">Website</span>
+            </article>
+
+            <article class="card project-card" data-category="ui" style="transition: opacity 0.3s ease;">
+                <h3 style="margin-bottom: 10px;">Content Creative</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">membuat content edukasi berbasis AI</p>
+                <span style="font-size: 0.8rem; background: var(--border-color); padding: 3px 8px; border-radius: 4px;">Content Creative</span>
+            </article>
+            
+            <article class="card project-card" data-category="web" style="transition: opacity 0.3s ease;">
+                <h3 style="margin-bottom: 10px;">Pemasangan Jaringan</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Membangun jaringan skala kecil (LAN) serta Troubleshooting Jaringan</p>
+                <span style="font-size: 0.8rem; background: var(--border-color); padding: 3px 8px; border-radius: 4px;">Networking</span>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ALKS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">ALKS.</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html" class="active">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button id="themeBtn" class="btn btn-outline" style="padding: 5px 15px;">🌙 Dark</button></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1 class="title">Keahlian <span>Saya</span></h1>
+        <p class="subtitle">Keahlian teknis dan alat yang saya kuasai.</p>
+
+        <div class="grid-container">
+            <div class="card">
+                <h3 style="margin-bottom: 20px; border-bottom: 2px solid var(--border-color); padding-bottom: 10px;">Teknis</h3>
+                <div class="skill-item">
+                    <div class="skill-name"><span>HTML & CSS</span> <span>50%</span></div>
+                    <progress value="50" max="100"></progress>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>JavaScript</span> <span>30%</span></div>
+                    <progress value="30" max="100"></progress>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>Konfigurasi Jaringan</span> <span>80%</span></div>
+                    <progress value="80" max="100"></progress>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom: 20px; border-bottom: 2px solid var(--border-color); padding-bottom: 10px;">Tools</h3>
+                <div class="skill-item">
+                    <div class="skill-name"><span>GitHub</span> <span>75%</span></div>
+                    <progress value="75" max="100"></progress>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>AI</span> <span>80%</span></div>
+                    <progress value="80" max="100"></progress>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>Toolkit Jaringan</span> <span>75%</span></div>
+                    <progress value="75" max="100"></progress>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom: 20px; border-bottom: 2px solid var(--border-color); padding-bottom: 10px;">Soft Skills</h3>
+                <ul style="list-style-position: inside; color: var(--text-muted); line-height: 2;">
+                    <li>Problem Solving</li>
+                    <li>Attention to Detail</li>
+                    <li>Time Management</li>
+                    <li>Kerja Tim</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ALKS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

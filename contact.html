@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <nav>
+        <a href="index.html" class="logo">ALKS.</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><button id="themeBtn" class="btn btn-outline" style="padding: 5px 15px;">🌙 Dark</button></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1 class="title">Hubungi<span>Saya</span></h1>
+        <p class="subtitle">Tertarik dengan latar belakang saya? Silakan isi form di bawah ini.</p>
+
+        <div class="card" style="max-width: 600px; margin: 0 auto;">
+            <form id="contactForm">
+                <fieldset style="border: none;">
+                    <legend style="display: none;">Formulir Kontak</legend>
+                    
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" class="form-control" placeholder="Masukkan nama Anda">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="contoh@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pesan">Deskripsi</label>
+                        <textarea id="pesan" rows="5" class="form-control" placeholder="Tuliskan pesan Anda..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%;">Kirim Pesan</button>
+                </fieldset>
+            </form>
+            <p id="formFeedback" style="margin-top: 15px; font-weight: 600; text-align: center;"></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ALKS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
